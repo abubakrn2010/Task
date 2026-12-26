@@ -202,47 +202,6 @@ const WorkspaceLayout = ({
                                 </NavLink>
 
                             </div>
-
-                            <p className="mb-3 mt-8 px-3 text-xs font-semibold uppercase tracking-wider text-zinc-500">
-                                More features
-                            </p>
-
-                            <div className="space-y-1">
-
-                                <div
-                                    title="Cycle pages will be added after confirming the API request and response schemas."
-                                    className="flex cursor-not-allowed items-center justify-between rounded-lg px-3 py-2.5 text-sm text-zinc-600"
-                                >
-                                    <span className="flex items-center gap-3">
-                                        <span>◷</span>
-                                        Cycles
-                                    </span>
-                                    <span className="text-[10px]">Soon</span>
-                                </div>
-
-                                <div
-                                    title="Module pages will be added after confirming the API request and response schemas."
-                                    className="flex cursor-not-allowed items-center justify-between rounded-lg px-3 py-2.5 text-sm text-zinc-600"
-                                >
-                                    <span className="flex items-center gap-3">
-                                        <span>▤</span>
-                                        Modules
-                                    </span>
-                                    <span className="text-[10px]">Soon</span>
-                                </div>
-
-                                <div
-                                    title="Notifications page will be added after confirming its response schema."
-                                    className="flex cursor-not-allowed items-center justify-between rounded-lg px-3 py-2.5 text-sm text-zinc-600"
-                                >
-                                    <span className="flex items-center gap-3">
-                                        <span>♢</span>
-                                        Notifications
-                                    </span>
-                                    <span className="text-[10px]">Soon</span>
-                                </div>
-
-                            </div>
                         </>
                     )}
 

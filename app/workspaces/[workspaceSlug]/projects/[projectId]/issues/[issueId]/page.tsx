@@ -393,7 +393,7 @@ export default function IssueDetailsPage() {
     if (!file) return
 
     try {
-      // First register the attachment and receive its upload URL.
+     
       const { data } = await axios.post(
         `${issueUrl}/attachments/`,
         {
@@ -404,7 +404,7 @@ export default function IssueDetailsPage() {
         { headers }
       )
 
-      // Then upload the actual file bytes to the returned URL.
+     
       await axios.put(data.upload.url, file, {
         headers: data.upload.headers
       })
@@ -421,7 +421,7 @@ export default function IssueDetailsPage() {
     if (!window.confirm('Delete this attachment?')) return
 
     try {
-      // The documented delete route is at project level, not issue level.
+    
       await axios.delete(`${base}/attachments/${attachmentId}`, { headers })
       getAttachments()
     } catch (error) {

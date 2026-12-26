@@ -7,9 +7,7 @@ import { getToken, removeToken } from '@/lib/token'
 
 const api = 'http://127.0.0.1:3000/api/v1'
 
-const AuthGuard = ({ children }: {
-    children: React.ReactNode
-}) => {
+const AuthGuard = ({ children }: { children: React.ReactNode}) => {
     const pathname = usePathname()
     const [loading, setLoading] = useState(true)
 

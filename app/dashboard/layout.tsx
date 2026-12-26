@@ -1,8 +1,4 @@
-const DashboardLayout = ({
-    children,
-}: {
-    children: React.ReactNode
-}) => {
+const DashboardLayout = ({children,}: {children: React.ReactNode}) => {
     return children
 }
 
